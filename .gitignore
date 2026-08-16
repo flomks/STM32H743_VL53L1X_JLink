@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# STM32CubeIDE build output
+Debug/
+Release/
+STM32CubeIDE/Debug/
+STM32CubeIDE/Release/
+build/
+
+# Compiler and linker artifacts
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+objects.list
+objects.mk
+sources.mk
+makefile
+subdir.mk
+
+# Local logs
+*.log
+JLink.log
+RTT*.log
+
+# Legacy migration backup
+.legacy_root_cubeide/
